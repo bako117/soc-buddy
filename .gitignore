@@ -1,0 +1,23 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+mcp_servers.json
+mcp_servers.json.tmp
+
+# Runtime data (audit logs can contain hostnames, usernames, IPs)
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor and tool state
+.vscode/
+.claude/
+
+# Private planning notes (kept local, not published)
+PLAN.md
+IDEAS.md
